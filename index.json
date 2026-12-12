@@ -2,6 +2,27 @@
   "schemaVersion": 1,
   "plates": [
     {
+      "id": "EI5-WP8",
+      "name": "Desert Dirt House",
+      "type": "adventure",
+      "description": "A dirt house in the desert. Nothing suspicious about it?",
+      "tags": [
+        "desert"
+      ],
+      "price": 100,
+      "author": {
+        "name": "Pot Kasztet",
+        "discordId": "779242486186246155",
+        "avatarUrl": "https://cdn.discordapp.com/avatars/779242486186246155/5820aa45090b26a8ea8a0e25fe58c612.png?size=128"
+      },
+      "file": "https://raw.githubusercontent.com/ApaceProject/buildplates/dev/files/EI5-WP8.buildplate",
+      "thumbnail": "https://raw.githubusercontent.com/ApaceProject/buildplates/dev/files/EI5-WP8.png",
+      "sizeBytes": 560533,
+      "sha256": "be563bfb562643cfab09d28e3197484ae7515a9ff08cfeb72e33dcf6b5872a5b",
+      "sourceSha256": "bbec054a1cf02903f3d70f592ca9ec5824529aa26b061e96091b5f906244c445",
+      "approvedAt": "2026-12-12T16:40:25.752Z"
+    },
+    {
       "id": "DLY-0BN",
       "name": "Desert Dirt House",
       "type": "adventure",
