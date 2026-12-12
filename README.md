@@ -21,3 +21,8 @@ Public reads — no token, raw URLs:
     https://raw.githubusercontent.com/ApaceProject/buildplates/dev/index.json
 
 Do not edit the catalog by hand: every catalog commit comes from the bot.
+
+Each plate entry carries `author: {name, discordId, avatarUrl}`. The
+author's identity is the **Discord ID** — display names can be faked,
+an ID cannot — so consumers (the website's author profiles) key on
+`discordId`, not on the name.
