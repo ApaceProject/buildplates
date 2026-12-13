@@ -3,7 +3,7 @@
   "plates": [
     {
       "id": "VDX-A3H",
-      "name": "779242486186246155",
+      "name": "Well... A well!",
       "type": "both",
       "description": "That well is occupied for months now! Please help and free it!",
       "tags": [
@@ -19,8 +19,8 @@
       },
       "file": "https://raw.githubusercontent.com/ApaceProject/buildplates/dev/files/VDX-A3H.buildplate",
       "thumbnail": "https://raw.githubusercontent.com/ApaceProject/buildplates/dev/files/VDX-A3H.png",
-      "sizeBytes": 540977,
-      "sha256": "13b02a3cfe8e43aeb51812fa7ed7720d06477279eb1abf775f5c31e646757323",
+      "sizeBytes": 540993,
+      "sha256": "31a833b242b494089b64a4b364fe0b1792eef0176da395304461f09bc0dd333e",
       "sourceSha256": "17c877b04e62d764a3aa1c81977612d3e9d0b5172fbcc95cd0eb912dca3feb49",
       "approvedAt": "2026-12-13T19:45:46.331Z"
     },
