@@ -2,6 +2,29 @@
   "schemaVersion": 1,
   "plates": [
     {
+      "id": "VDX-A3H",
+      "name": "779242486186246155",
+      "type": "both",
+      "description": "That well is occupied for months now! Please help and free it!",
+      "tags": [
+        "desert",
+        "well",
+        "cacti"
+      ],
+      "price": 20,
+      "author": {
+        "name": "Kot Pasztet",
+        "discordId": "779242486186246155",
+        "avatarUrl": "https://cdn.discordapp.com/avatars/779242486186246155/5820aa45090b26a8ea8a0e25fe58c612.png?size=128"
+      },
+      "file": "https://raw.githubusercontent.com/ApaceProject/buildplates/dev/files/VDX-A3H.buildplate",
+      "thumbnail": "https://raw.githubusercontent.com/ApaceProject/buildplates/dev/files/VDX-A3H.png",
+      "sizeBytes": 540977,
+      "sha256": "13b02a3cfe8e43aeb51812fa7ed7720d06477279eb1abf775f5c31e646757323",
+      "sourceSha256": "17c877b04e62d764a3aa1c81977612d3e9d0b5172fbcc95cd0eb912dca3feb49",
+      "approvedAt": "2026-12-13T19:45:46.331Z"
+    },
+    {
       "id": "W8D-7AY",
       "name": "Desert Dirt House",
       "type": "adventure",
